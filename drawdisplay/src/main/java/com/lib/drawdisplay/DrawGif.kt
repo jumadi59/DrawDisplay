@@ -2,14 +2,14 @@ package com.lib.drawdisplay
 
 import android.graphics.Canvas
 import android.graphics.Movie
-import com.lib.drawdisplay.core.DrawDisplayManager
+import com.lib.core.DeviceManager
 import java.io.InputStream
 
 open class DrawGif(
     gifInputStream: InputStream,
     protected val loop: Boolean = true,
     override val displaySize: IntArray =
-        DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)
+        DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)
 ) : DrawDisplay() {
 
     /** Expose biar child bisa akses langsung kalau perlu */

@@ -5,7 +5,7 @@ import android.graphics.Canvas
 import android.graphics.Matrix
 import android.graphics.Paint
 import androidx.core.graphics.withSave
-import com.lib.drawdisplay.core.DrawDisplayManager
+import com.lib.core.DeviceManager
 import kotlin.math.max
 import kotlin.math.min
 import kotlin.math.sin
@@ -14,7 +14,7 @@ class DrawAnimateZoom(
     private var bitmap: Bitmap,
     private val durationMs: Long = 2000L,
     override val displaySize: IntArray =
-        DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)
+        DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)
 ) : DrawDisplay() {
 
     /** skala animasi dari -> ke (di ruang konten, sebelum user transform) */

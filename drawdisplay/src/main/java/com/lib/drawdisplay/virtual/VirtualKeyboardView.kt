@@ -11,10 +11,10 @@ import android.os.Looper
 import android.util.AttributeSet
 import android.view.MotionEvent
 import android.view.View
-import com.lib.drawdisplay.core.BaseKeyboardHelper
-import com.lib.drawdisplay.core.KeyAction
-import com.lib.drawdisplay.core.KeyCode
-import com.lib.drawdisplay.core.KeyboardListener
+import com.lib.core.helpers.BaseKeyboardHelper
+import com.lib.core.helpers.KeyAction
+import com.lib.core.helpers.KeyCode
+import com.lib.core.helpers.KeyboardListener
 import kotlin.math.min
 
 class VirtualKeyboardView @JvmOverloads constructor(

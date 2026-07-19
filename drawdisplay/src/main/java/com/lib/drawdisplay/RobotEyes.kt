@@ -5,8 +5,8 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Path
 import android.graphics.RectF
-import com.lib.drawdisplay.core.DrawDisplayManager
-import com.lib.drawdisplay.core.KeyCode
+import com.lib.core.DeviceManager
+import com.lib.core.helpers.KeyCode
 import com.lib.drawdisplay.screen.Screen
 import com.lib.drawdisplay.screen.ScreenResult
 import com.lib.drawdisplay.screen.UiEngine
@@ -60,7 +60,7 @@ class RobotEyesScreen(override var uiEngine: UiEngine? = null, mood: EyeMood = E
     }
 }
 
-class RobotEyesDraw(mood: EyeMood = EyeMood.NEUTRAL, override val displaySize: IntArray = DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)) : DrawDisplay() {
+class RobotEyesDraw(mood: EyeMood = EyeMood.NEUTRAL, override val displaySize: IntArray = DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)) : DrawDisplay() {
 
     private var scope = CoroutineScope(Dispatchers.IO)
     private val eyes = RobotEyes(mood)

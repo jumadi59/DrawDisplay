@@ -5,11 +5,11 @@ import android.os.Bundle
 import android.util.Log
 import androidx.lifecycle.DefaultLifecycleObserver
 import androidx.lifecycle.LifecycleOwner
-import com.lib.drawdisplay.core.BaseDisplayHelper
-import com.lib.drawdisplay.core.BaseKeyboardHelper
-import com.lib.drawdisplay.core.KeyAction
-import com.lib.drawdisplay.core.KeyCode
-import com.lib.drawdisplay.core.KeyboardListener
+import com.lib.core.helpers.BaseDisplayHelper
+import com.lib.core.helpers.BaseKeyboardHelper
+import com.lib.core.helpers.KeyAction
+import com.lib.core.helpers.KeyCode
+import com.lib.core.helpers.KeyboardListener
 import com.lib.drawdisplay.screen.ui.ViewScreen
 import kotlinx.coroutines.delay
 import kotlinx.coroutines.launch

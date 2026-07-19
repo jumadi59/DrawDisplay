@@ -2,7 +2,7 @@ package com.lib.drawdisplay.screen.ui
 
 import android.view.View
 import androidx.recyclerview.widget.RecyclerView
-import com.lib.drawdisplay.core.KeyCode
+import com.lib.core.helpers.KeyCode
 import com.lib.drawdisplay.screen.ScreenResult
 
 abstract class ListViewScreen<T, VH : ItemAdapter.ViewHolder> : ViewScreen() {

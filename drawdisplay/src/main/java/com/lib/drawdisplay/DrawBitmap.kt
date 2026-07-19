@@ -5,8 +5,8 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import androidx.core.graphics.createBitmap
-import com.lib.drawdisplay.core.DrawDisplayManager
-import com.lib.drawdisplay.core.BaseDisplayHelper
+import com.lib.core.DeviceManager
+import com.lib.core.helpers.BaseDisplayHelper
 import kotlin.math.max
 import kotlin.math.min
 import androidx.core.graphics.scale
@@ -17,7 +17,7 @@ open class DrawBitmap(
 ) : DrawDisplay() {
 
     override val displaySize: IntArray =
-        DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)
+        DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)
 
     @Volatile var hAlign: HAlign = HAlign.CENTER
     @Volatile var vAlign: VAlign = VAlign.CENTER

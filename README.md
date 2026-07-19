@@ -19,7 +19,11 @@ dependencyResolutionManagement {
 
 ```gradle
 dependencies {
-    implementation "com.github.jumadi59:DrawDisplay:1.0.2"
+    implementation "com.github.jumadi59:DrawDisplay:1.0.3"
+
+    // Required by DrawDisplay at compile/runtime.
+    // Keep core private by adding your local AAR/JAR, not as a public Maven dependency.
+    implementation files("libs/core-release_1.0.61.jar")
 }
 ```
 
@@ -37,10 +41,10 @@ drawdisplay/build/outputs/aar/drawdisplay-release.aar
 
 ## Basic Usage
 
-Register a display target:
+DrawDisplay uses the private `com.lib.core` contracts from your local core AAR/JAR. Register a display target through your existing `DeviceManager`:
 
 ```kotlin
-DrawDisplayManager.displayHelper = myDisplayHelper
+DeviceManager.helper.displayHelper = myDisplayHelper
 ```
 
 Render text:

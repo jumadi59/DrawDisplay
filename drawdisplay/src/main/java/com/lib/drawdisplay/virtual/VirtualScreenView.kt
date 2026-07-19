@@ -12,7 +12,7 @@ import android.util.AttributeSet
 import android.util.DisplayMetrics
 import android.util.TypedValue
 import android.view.View
-import com.lib.drawdisplay.core.BaseDisplayHelper
+import com.lib.core.helpers.BaseDisplayHelper
 import androidx.core.graphics.createBitmap
 
 class VirtualScreenView @JvmOverloads constructor(

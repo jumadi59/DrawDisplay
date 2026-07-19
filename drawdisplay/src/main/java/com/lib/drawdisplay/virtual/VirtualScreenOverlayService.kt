@@ -19,7 +19,7 @@ import android.view.MotionEvent
 import android.view.WindowManager
 import android.widget.FrameLayout
 import androidx.core.app.NotificationCompat
-import com.lib.drawdisplay.core.DrawDisplayManager
+import com.lib.core.DeviceManager
 import kotlin.math.abs
 
 class VirtualScreenOverlayService : Service() {
@@ -81,7 +81,7 @@ class VirtualScreenOverlayService : Service() {
         //val view = FrameLayout(baseContext)
         val view = VirtualScreenView(this)
 
-        DrawDisplayManager.displayHelper = view
+        DeviceManager.helper.displayHelper = view
 
         val type = if (Build.VERSION.SDK_INT >= Build.VERSION_CODES.O) {
             WindowManager.LayoutParams.TYPE_APPLICATION_OVERLAY
@@ -155,7 +155,7 @@ class VirtualScreenOverlayService : Service() {
     }
 
     private fun stopOverlay() {
-        DrawDisplayManager.displayHelper = null
+        DeviceManager.helper.displayHelper = null
         overlayView?.let { view ->
             runCatching { windowManager.removeView(view) }
         }
@@ -227,7 +227,7 @@ class VirtualScreenOverlayService : Service() {
         }
 
         fun stop(context: Context) {
-            DrawDisplayManager.displayHelper = null
+            DeviceManager.helper.displayHelper = null
             val intent = Intent(context, VirtualScreenOverlayService::class.java).apply {
                 action = ACTION_STOP
             }

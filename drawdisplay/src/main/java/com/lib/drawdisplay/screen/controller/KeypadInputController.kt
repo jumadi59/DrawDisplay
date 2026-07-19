@@ -1,8 +1,8 @@
 package com.lib.drawdisplay.screen.controller
 
 import android.widget.EditText
-import com.lib.drawdisplay.core.KeyCode
-import com.lib.drawdisplay.core.MultiTapKeypad
+import com.lib.core.helpers.KeyCode
+import com.lib.core.util.MultiTapKeypad
 
 enum class InputMode { ABC, NUM }
 

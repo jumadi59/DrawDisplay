@@ -7,7 +7,7 @@ import android.util.Log
 import android.view.View
 import android.view.ViewGroup
 import android.widget.EditText
-import com.lib.drawdisplay.core.KeyCode
+import com.lib.core.helpers.KeyCode
 import com.lib.drawdisplay.screen.Screen
 import com.lib.drawdisplay.screen.ScreenResult
 import com.lib.drawdisplay.screen.UiEngine

@@ -4,7 +4,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import androidx.core.graphics.createBitmap
 import androidx.core.graphics.withSave
-import com.lib.drawdisplay.core.BaseDisplayHelper
+import com.lib.core.helpers.BaseDisplayHelper
 import kotlin.math.max
 import kotlin.math.min
 

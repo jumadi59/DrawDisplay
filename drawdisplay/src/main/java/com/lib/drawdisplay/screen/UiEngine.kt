@@ -5,11 +5,11 @@ import android.graphics.Canvas
 import android.os.SystemClock
 import android.view.Choreographer
 import androidx.core.graphics.createBitmap
-import com.lib.drawdisplay.core.BaseDisplayHelper
-import com.lib.drawdisplay.core.BaseKeyboardHelper
-import com.lib.drawdisplay.core.KeyAction
-import com.lib.drawdisplay.core.KeyCode
-import com.lib.drawdisplay.core.KeyboardListener
+import com.lib.core.helpers.BaseDisplayHelper
+import com.lib.core.helpers.BaseKeyboardHelper
+import com.lib.core.helpers.KeyAction
+import com.lib.core.helpers.KeyCode
+import com.lib.core.helpers.KeyboardListener
 import com.lib.drawdisplay.DrawDisplay
 import com.lib.drawdisplay.screen.ui.ViewScreen
 import kotlinx.coroutines.CoroutineScope

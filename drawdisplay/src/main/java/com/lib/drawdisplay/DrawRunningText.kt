@@ -5,7 +5,7 @@ import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
 import android.util.TypedValue
-import com.lib.drawdisplay.core.DrawDisplayManager
+import com.lib.core.DeviceManager
 import android.graphics.*
 
 class DrawRunningText(
@@ -15,7 +15,7 @@ class DrawRunningText(
     /** Kecepatan piksel per frame (≈ per 16 ms pada 60 FPS) */
     @Volatile var speedPxPerFrame: Float = 5f,
     override val displaySize: IntArray =
-        DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)
+        DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)
 ) : DrawDisplay() {
 
     enum class Direction { LEFT, RIGHT }
@@ -46,7 +46,7 @@ class DrawRunningText(
     private var textX: Float = 0f
     private var baselineYInArea: Float = 0f
 
-    private val metrics = DrawDisplayManager.displayHelper?.metrics
+    private val metrics = DeviceManager.helper.displayHelper?.metrics
         ?: Resources.getSystem().displayMetrics
 
     private val fillPaint = Paint(Paint.ANTI_ALIAS_FLAG).apply {

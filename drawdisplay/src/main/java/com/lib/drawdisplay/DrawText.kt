@@ -14,15 +14,15 @@ import android.text.TextUtils
 import android.util.TypedValue
 import androidx.core.graphics.createBitmap
 import androidx.core.graphics.withSave
-import com.lib.drawdisplay.core.DrawDisplayManager
-import com.lib.drawdisplay.core.BaseDisplayHelper
+import com.lib.core.DeviceManager
+import com.lib.core.helpers.BaseDisplayHelper
 import kotlin.math.max
 import kotlin.math.min
 
 open class DrawText(
     text: CharSequence,
     override val displaySize: IntArray =
-        DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0),
+        DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0),
     /** Margin ke tepi viewport dalam px */
     @Volatile var marginPx: Int = 12,
 ) : DrawDisplay() {
@@ -49,7 +49,7 @@ open class DrawText(
     @Volatile var shadowDx: Float = 0f
     @Volatile var shadowDy: Float = 0f
 
-    private val metrics = DrawDisplayManager.displayHelper?.metrics
+    private val metrics = DeviceManager.helper.displayHelper?.metrics
         ?: Resources.getSystem().displayMetrics
 
     private val paint = TextPaint(Paint.ANTI_ALIAS_FLAG).apply {

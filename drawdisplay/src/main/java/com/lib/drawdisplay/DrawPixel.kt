@@ -6,8 +6,8 @@ import android.graphics.Color
 import android.graphics.Paint
 import android.graphics.Rect
 import androidx.core.graphics.createBitmap
-import com.lib.drawdisplay.core.DrawDisplayManager
-import com.lib.drawdisplay.core.BaseDisplayHelper
+import com.lib.core.DeviceManager
+import com.lib.core.helpers.BaseDisplayHelper
 import androidx.core.graphics.scale
 import androidx.core.graphics.get
 
@@ -21,7 +21,7 @@ open class DrawPixel(
     private var bitmap: Bitmap,
     private val displayPixel: IntArray = intArrayOf(32, 32),
     override val displaySize: IntArray =
-        DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)
+        DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)
 ) : DrawDisplay() {
 
     @Volatile var drawGridLines: Boolean = true

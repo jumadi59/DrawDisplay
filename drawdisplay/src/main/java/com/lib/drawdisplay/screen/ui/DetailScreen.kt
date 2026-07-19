@@ -3,7 +3,7 @@ package com.lib.drawdisplay.screen.ui
 import android.graphics.Canvas
 import android.graphics.Color
 import android.graphics.Paint
-import com.lib.drawdisplay.core.KeyCode
+import com.lib.core.helpers.KeyCode
 import com.lib.drawdisplay.screen.Paints
 import com.lib.drawdisplay.screen.Screen
 import com.lib.drawdisplay.screen.ScreenResult

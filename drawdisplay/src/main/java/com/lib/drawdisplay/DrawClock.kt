@@ -2,7 +2,7 @@ package com.lib.drawdisplay
 
 import android.graphics.*
 import androidx.core.graphics.withSave
-import com.lib.drawdisplay.core.DrawDisplayManager
+import com.lib.core.DeviceManager
 import java.util.Calendar
 import java.util.TimeZone
 import kotlin.math.cos
@@ -10,7 +10,7 @@ import kotlin.math.min
 import kotlin.math.sin
 
 class DrawClock(
-    override val displaySize: IntArray = DrawDisplayManager.displayHelper?.displaySize ?: intArrayOf(0, 0)
+    override val displaySize: IntArray = DeviceManager.helper.displayHelper?.displaySize ?: intArrayOf(0, 0)
 ) : DrawDisplay() {
 
     // Opsi tampilan

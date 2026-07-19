@@ -1,7 +1,7 @@
 package com.lib.drawdisplay.screen
 
 import android.graphics.Canvas
-import com.lib.drawdisplay.core.KeyCode
+import com.lib.core.helpers.KeyCode
 
 // =========================
 // 3) Kontrak Screen
