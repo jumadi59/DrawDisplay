@@ -6,6 +6,8 @@ Android library for drawing text, bitmaps, GIFs, clocks, simple animations, virt
 
 With JitPack:
 
+[![](https://jitpack.io/v/jumadi59/DrawDisplay.svg)](https://jitpack.io/#jumadi59/DrawDisplay)
+
 ```gradle
 dependencyResolutionManagement {
     repositoriesMode.set(RepositoriesMode.FAIL_ON_PROJECT_REPOS)
